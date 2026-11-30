@@ -16,8 +16,8 @@ const PORTFOLIO_DATA = {
     location: "Orléans, France",
     email: "killiannkounkou06@gmail.com",
     phone: "06 21 04 66 48",
-    github: "https://github.com/killian-nkounkou",
-    linkedin: "https://www.linkedin.com/in/killian-nkounkou-387ab6418/", 
+    github: "https://github.com",
+    linkedin: "https://linkedin.com", 
     cvFile: "CV_Killian-Nkounkou.pdf", 
     availability: "Recherche un stage en développement / sécurité informatique",
     summary: "Étudiant en 2ᵉ année de BTS SIO option SLAM (Solutions Logicielles et Applications Métiers), je recherche un stage pour développer mes compétences en développement d'applications et en sécurisation des systèmes."
@@ -138,6 +138,6 @@ const PORTFOLIO_DATA = {
   veille: {
     subject: "L'évolution des méthodes d'authentification pour sécuriser les comptes utilisateurs sur les réseaux sociaux",
     summary: "Suivi des évolutions des méthodes d'authentification (mot de passe, 2FA, passkeys, biométrie...) utilisées par les plateformes sociales pour protéger les comptes utilisateurs, et des menaces qui les poussent à évoluer.",
-    articlePage: "https://canva.link"
+    articlePage: "VEILLE INFORMATIONNELLE.pptx"
   }
 };
