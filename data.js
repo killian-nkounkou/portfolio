@@ -136,7 +136,7 @@ const PORTFOLIO_DATA = {
   // VEILLE TECHNOLOGIQUE
   // ---------------------------------------------------------------
   veille: {
-    subject: "L'évolution des méthodes d'authentification pour sécuriser les comptes utilisateurs sur les réseaux sociaux",
+    subject: "L'évolution des méthodes d'authentification",
     summary: "Suivi des évolutions des méthodes d'authentification (mot de passe, 2FA, passkeys, biométrie...) utilisées par les plateformes sociales pour protéger les comptes utilisateurs, et des menaces qui les poussent à évoluer.",
     articlePage: "VEILLE INFORMATIONNELLE.pptx"
   }
