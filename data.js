@@ -1,7 +1,8 @@
 /*
-  data.js — CONTENU DU PORTFOLIO
-  ================================
-  Ce fichier centralise tout le contenu modifiable du site.
+  data.js — CONTENU DU PORTFOLIO & ÉPREUVE E4
+  ============================================
+  Centralise les informations de profil, compétences, expériences,
+  projets détaillés (stage + dépôts GitHub), correspondance E4 et veille.
 */
 
 const PORTFOLIO_DATA = {
@@ -11,29 +12,30 @@ const PORTFOLIO_DATA = {
   // ---------------------------------------------------------------
   profile: {
     name: "Killian Nkounkou",
-    role: "Étudiant BTS SIO SLAM — 2ᵉ année",
-    tagline: "Je conçois et sécurise des applications, du modèle de données jusqu'au déploiement.",
-    location: "Orléans, France",
+    role: "Étudiant BTS SIO SLAM — 2ᵉ année | Dossier Épreuve E4",
+    tagline: "Je conçois, développe et sécurise des applications web et métiers, de la modélisation Merise/SQL jusqu'au déploiement.",
+    location: "Orléans, France (Permis B)",
     email: "killiannkounkou06@gmail.com",
-    phone: "06 21 04 66 48",
-    github: "https://github.com",
-    linkedin: "https://linkedin.com", 
-    cvFile: "CV_Killian-Nkounkou.pdf", 
-    availability: "Recherche un stage en développement / sécurité informatique",
-    summary: "Étudiant en 2ᵉ année de BTS SIO option SLAM (Solutions Logicielles et Applications Métiers), je recherche un stage pour développer mes compétences en développement d'applications et en sécurisation des systèmes."
+    phone: "06 21 04 64 48",
+    github: "https://github.com/killian-nkounkou",
+    linkedin: "https://www.linkedin.com/in/killian-nkounkou",
+    cvFile: "CV_Killian-Nkounkou.pdf",
+    availability: "Recherche un stage de développeur d'applications (2ᵉ année BTS SIO SLAM)",
+    summary: "Étudiant en 2ᵉ année de BTS SIO option SLAM (Solutions Logicielles et Applications Métiers) au Lycée Benjamin Franklin d'Orléans, je présente ici mes réalisations en stage et mes dépôts GitHub en lien direct avec les compétences évaluées lors de l'épreuve E4.",
+    softSkills: ["Autonome", "Esprit analytique", "Créatif", "Curieux", "Travail en équipe (SCRUM)"]
   },
 
   // ---------------------------------------------------------------
-  // COMPÉTENCES
+  // COMPÉTENCES TECHNIQUES
   // ---------------------------------------------------------------
   skillGroups: [
     {
       category: "Développement Web",
-      skills: ["PHP", "JavaScript", "HTML/CSS", "Architecture MVC", "jQuery", "Ajax", "Bootstrap", "CodeIgniter"]
+      skills: ["PHP (PDO / MVC)", "JavaScript (ES6+)", "HTML5 / CSS3", "jQuery & Ajax", "Bootstrap", "CodeIgniter"]
     },
     {
-      category: "Développement Objet & Mobile",
-      skills: ["POO (PHP / Java)", "Python", "Android Studio (XML)", "JUnit", "SonarQube"]
+      category: "POO & Développement Mobile",
+      skills: ["Java", "Python", "Android Studio (XML)", "JUnit (Tests unitaires)", "SonarQube"]
     },
     {
       category: "Bases de données (SGBDR)",
@@ -41,23 +43,23 @@ const PORTFOLIO_DATA = {
     },
     {
       category: "Conception & Gestion de projet",
-      skills: ["UML", "Merise (Modélisation)", "Méthode SCRUM", "Trello", "GanttProject"]
+      skills: ["Merise (MCD / MLD)", "UML", "Méthode Agile SCRUM", "Trello", "GanttProject"]
     },
     {
-      category: "Cybersécurité & Juridique",
-      skills: ["Requêtes préparées", "Hachage de données", "Jetons JWT / CSRF", "Conformité RGPD"]
+      category: "Cybersécurité & Droit IT",
+      skills: ["Requêtes préparées (anti-SQLi)", "Hachage sécurisé", "Jetons JWT & CSRF", "Conformité RGPD"]
     },
     {
-      category: "Solutions CMS & Outils IT",
-      skills: ["WordPress", "WooCommerce", "GLPI", "Composer", "Doxygen"]
+      category: "CMS & Outils Métier",
+      skills: ["WordPress & WooCommerce", "GLPI (Gestion de parc)", "Composer", "Doxygen"]
     },
     {
-      category: "Environnement & Outils de dev",
-      skills: ["Git (Sublime Merge)", "VS Code", "Eclipse IDE", "XAMPP", "Windows / macOS / Linux", "VirtualBox"]
+      category: "Environnement & DevOps",
+      skills: ["Git / GitHub (Sublime Merge)", "VS Code & Eclipse IDE", "XAMPP", "Linux / Windows / macOS", "VirtualBox"]
     },
     {
       category: "Langues",
-      skills: ["Francais", "Anglais (Technique)"]
+      skills: ["Français (natif)", "Anglais (Niveau B1 — technique)"]
     }
   ],
 
@@ -68,24 +70,26 @@ const PORTFOLIO_DATA = {
     {
       period: "2025 — 2027 (2ᵉ année en cours)",
       title: "BTS SIO — option SLAM",
-      place: "Lycée Benjamin Franklin (45)",
-      detail: "Solutions Logicielles et Applications Métiers."
+      place: "Lycée Benjamin Franklin — Orléans (45)",
+      detail: "Solutions Logicielles et Applications Métiers : conception d'applications, SGBDR et cybersécurité."
     },
     {
       period: "2023 — 2024",
       title: "Baccalauréat STI2D",
-      place: "Lycée Maurice Genevoix (45)"
+      place: "Lycée Maurice Genevoix — Ingré (45)",
+      detail: "Sciences et Technologies de l'Industrie et du Développement Durable."
     },
     {
       period: "2021",
       title: "Diplôme National du Brevet",
-      place: "Collège René Cassin (41)"
+      place: "Collège René Cassin — Ouzouer-le-Marché (41)",
+      detail: ""
     }
   ],
 
   educationGoal: {
-    title: "Poursuite d'études souhaitée",
-    detail: "Licence MIAGE"
+    title: "Poursuite d'études envisagée",
+    detail: "Licence MIAGE (Méthodes Informatiques Appliquées à la Gestion des Entreprises)"
   },
 
   // ---------------------------------------------------------------
@@ -93,16 +97,15 @@ const PORTFOLIO_DATA = {
   // ---------------------------------------------------------------
   experience: [
     {
-      period: "2026",
-      title: "Création d'identité visuelle — Stage",
+      period: "Mai — Juin 2026",
+      title: "Développeur Web & Identité Visuelle — Stage (1ʳᵉ année BTS)",
       place: "Signal Net 41",
-      url: "https://signal-net.fr",
+      url: "https://www.signal-net.fr",
       tasks: [
-        "Création de profils sur les réseaux sociaux",
-        "Création de flyers",
-        "Création d'un site web",
-        "Sécurisation d'un site web",
-        "Hébergement d'un site web"
+        "Conception, développement et mise en ligne du site vitrine professionnel (www.signal-net.fr)",
+        "Sécurisation de l'application web (HTTPS, protection des formulaires, bonnes pratiques)",
+        "Configuration de l'hébergement web et du nom de domaine",
+        "Création de l'identité visuelle (flyers) et déploiement de la présence sur les réseaux sociaux"
       ]
     },
     {
@@ -111,33 +114,129 @@ const PORTFOLIO_DATA = {
       place: "Amazon",
       url: "",
       tasks: [
-        "Rangement de colis",
-        "Tri des colis",
-        "Manutention"
+        "Tri, rangement et préparation des commandes dans le respect des délais et normes qualité",
+        "Manutention et travail en équipe au sein d'un environnement logistique rythmé"
       ]
     }
   ],
 
   // ---------------------------------------------------------------
-  // PROJETS
+  // PROJETS DÉTAILLÉS (STAGE + DÉPÔTS GITHUB)
   // ---------------------------------------------------------------
   projects: [
     {
-      title: "Portfolio personnel",
-      period: "2026",
-      description: "Ce site : vitrine de mon parcours, mes projets et ma veille technologique, pensé pour être mis à jour facilement au fil du BTS.",
-      stack: ["HTML", "CSS", "JavaScript"],
-      link: "",
+      title: "Site vitrine & Identité numérique — Signal Net 41",
+      period: "Mai — Juin 2026",
+      context: "Stage en entreprise (1ʳᵉ année BTS SIO)",
+      description: "Conception, sécurisation et mise en production complète de la présence en ligne d'une entreprise de nettoyage et d'entretien.",
+      highlights: [
+        "Développement et intégration responsive du site vitrine présentant les prestations et la prise de contact (www.signal-net.fr).",
+        "Sécurisation des formulaires et mise en place du certificat SSL (HTTPS) lors de la configuration de l'hébergement.",
+        "Création de supports de communication (flyers) et déploiement des profils sur les réseaux sociaux."
+      ],
+      e4Competences: "E4 : Développer la présence en ligne de l'organisation • Mettre à disposition un service informatique",
+      stack: ["HTML5", "CSS3", "PHP", "JavaScript", "Sécurité Web", "Hébergement"],
+      link: "https://www.signal-net.fr",
       repo: ""
+    },
+    {
+      title: "GSB v2026 — Gestion des Comptes-Rendus & Praticiens",
+      period: "2026",
+      context: "Projet BTS SIO SLAM (2ᵉ année) • Dépôt GitHub",
+      description: "Application métier de suivi des visites des délégués médicaux, des praticiens de santé et des échantillons pharmaceutiques pour le laboratoire Galaxy Swiss Bourdin.",
+      highlights: [
+        "Modélisation complète des données sous Merise (MCD/MLD) et implémentation de la base relationnelle sous MySQL.",
+        "Développement des fonctionnalités CRUD en PHP / PDO (saisie des comptes-rendus, consultation des praticiens et médicaments).",
+        "Sécurisation des accès et protection contre les injections SQL via requêtes préparées paramétrées."
+      ],
+      e4Competences: "E4 : Gérer le patrimoine informatique • Mettre à disposition un service informatique • Travailler en mode projet",
+      stack: ["PHP", "PDO", "MySQL", "Merise", "HTML/CSS", "Git"],
+      link: "",
+      repo: "https://github.com/killian-nkounkou/gsbv_2026"
+    },
+    {
+      title: "Mode-Projection — Application de projection & régie scénique",
+      period: "2026",
+      context: "Projet collaboratif • Dépôt GitHub",
+      description: "Application de présentation et de projection multi-langue destinée à l'affichage scénique (paroles, textes, régie vidéo et flux OBS Studio).",
+      highlights: [
+        "Gestion et affichage dynamique d'une bibliothèque de contenus (chants, textes structurés) avec interface de contrôle.",
+        "Support de l'internationalisation (FR/EN) et adaptation aux contraintes de diffusion vidéo (intégration OBS Studio).",
+        "Travail collaboratif versionné sur GitHub avec séparation modulaire des responsabilités."
+      ],
+      e4Competences: "E4 : Travailler en mode projet • Mettre à disposition un service informatique • Répondre aux incidents et demandes",
+      stack: ["JavaScript", "HTML5", "CSS3", "JSON/XML", "OBS Studio", "Git"],
+      link: "",
+      repo: "https://github.com/killian-nkounkou/Mode-projection"
+    },
+    {
+      title: "Portfolio & Dossier de Veille Technologique",
+      period: "2026",
+      context: "Projet personnel • Dépôt GitHub",
+      description: "Vitrine professionnelle développée sans framework lourd pour présenter mon parcours, mes réalisations BTS SIO SLAM, ma matrice E4 et ma veille cybersécurité.",
+      highlights: [
+        "Architecture modulaire pilotée par un fichier de configuration centralisé (data.js) permettant une mise à jour rapide.",
+        "Intégration d'un tableau de correspondance avec le référentiel E4 et d'un support de veille téléchargeable (.pptx).",
+        "Déploiement continu via GitHub et GitHub Pages."
+      ],
+      e4Competences: "E4 : Développer la présence en ligne • Organiser son développement professionnel",
+      stack: ["HTML5", "CSS3", "JavaScript Vanilla", "GitHub Pages"],
+      link: "https://killian-nkounkou.github.io/portfolio/",
+      repo: "https://github.com/killian-nkounkou/portfolio"
     }
   ],
+
+  // ---------------------------------------------------------------
+  // ÉPREUVE E4 — CORRESPONDANCE COMPÉTENCES & RÉALISATIONS
+  // ---------------------------------------------------------------
+  e4: {
+    title: "Lien avec l'épreuve E4 (Support et mise à disposition de services informatiques)",
+    subtitle: "Tableau de correspondance entre les 6 blocs de compétences du référentiel BTS SIO et les preuves concrètes issues de mon stage et de mes dépôts GitHub.",
+    rows: [
+      {
+        bloc: "Gérer le patrimoine informatique",
+        attendus: "Recenser et identifier les ressources, exploiter des référentiels, normes et standards, vérifier les conditions de continuité et de sécurité.",
+        preuves: "Modélisation Merise (MCD/MLD) & bases MySQL sur gsbv_2026 ; gestion de version collaborative sur GitHub (gsbv_2026, Mode-projection, portfolio) ; requêtes préparées PDO et conformité RGPD."
+      },
+      {
+        bloc: "Répondre aux incidents et demandes d'assistance",
+        attendus: "Collecter, suivre et orienter les demandes, analyser les incidents et résoudre les dysfonctionnements.",
+        preuves: "Analyse et correction de bugs PHP/SQL et d'affichage sur gsbv_2026 et Mode-projection ; tests de formulaires et suivi des tickets sur Trello."
+      },
+      {
+        bloc: "Développer la présence en ligne de l'organisation",
+        attendus: "Valoriser l'image de l'organisation, référencer et assurer la sécurité/évolutivité du service web.",
+        preuves: "Stage Signal Net 41 (conception, sécurisation HTTPS et mise en ligne de www.signal-net.fr, flyers, réseaux sociaux) et publication de ce portfolio sur GitHub Pages."
+      },
+      {
+        bloc: "Travailler en mode projet",
+        attendus: "Analyser les objectifs et modalités d'organisation, planifier les activités et évaluer les indicateurs de suivi.",
+        preuves: "Développement collaboratif sur le dépôt Mode-projection et conduite du projet gsbv_2026 avec méthode SCRUM, Trello et GanttProject."
+      },
+      {
+        bloc: "Mettre à disposition un service informatique",
+        attendus: "Déployer un service, accompagner les utilisateurs et vérifier l'efficacité de la solution.",
+        preuves: "Déploiement en production et configuration d'hébergement chez Signal Net 41 ; mise à disposition des interfaces métier sur gsbv_2026 et de la régie d'affichage Mode-projection."
+      },
+      {
+        bloc: "Organiser son développement professionnel",
+        attendus: "Mettre en place une veille informationnelle, gérer son identité professionnelle et construire son projet.",
+        preuves: "Veille technologique sur l'évolution des méthodes d'authentification (Passkeys FIDO2, MFA Fatigue ANSSI, biométrie comportementale + support .pptx), profil GitHub actif et poursuite d'études en Licence MIAGE."
+      }
+    ]
+  },
 
   // ---------------------------------------------------------------
   // VEILLE TECHNOLOGIQUE
   // ---------------------------------------------------------------
   veille: {
     subject: "L'évolution des méthodes d'authentification",
-    summary: "Suivi des évolutions des méthodes d'authentification (mot de passe, 2FA, passkeys, biométrie...) utilisées par les plateformes sociales pour protéger les comptes utilisateurs, et des menaces qui les poussent à évoluer.",
-    articlePage: "VEILLE INFORMATIONNELLE.pptx"
+    summary: "Analyse de la transition vers le « Passwordless » face aux limites des mots de passe classiques et du MFA par SMS : explosion de la MFA Fatigue (ANSSI), généralisation des Passkeys (FIDO2) imposée par Microsoft dès septembre 2026, et émergence de la biométrie comportementale passive pilotée par l'IA.",
+    highlights: [
+      "Menaces actuelles : phishing automatisé par IA et attaques par harcèlement de notifications Push (MFA Fatigue).",
+      "Standardisation FIDO2 / Passkeys : cryptographie asymétrique liée au domaine et retrait progressif du MFA par SMS.",
+      "Authentification continue (Zero Trust) : analyse en arrière-plan de la frappe clavier et des mouvements de souris."
+    ],
+    articlePage: "VEILLE_INFORMATIONNELLE_v2.pptx"
   }
 };

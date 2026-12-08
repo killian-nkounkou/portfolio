@@ -3,23 +3,31 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Killian Nkounkou — Portfolio</title>
-  <meta name="description" content="Portfolio de Killian Nkounkou, étudiant BTS SIO SLAM — développement, bases de données, cybersécurité.">
-  <link rel="preconnect" href="https://googleapis.com">
-  <link href="https://googleapis.com" rel="stylesheet">
+  <title>Killian Nkounkou — Portfolio &amp; Épreuve E4 | BTS SIO SLAM</title>
+  <meta name="description" content="Portfolio et dossier de compétences BTS SIO SLAM (Épreuve E4) de Killian Nkounkou : projets GitHub (gsbv_2026, Mode-projection, portfolio), stage Signal Net 41 et veille technologique.">
+  <meta property="og:title" content="Killian Nkounkou — Portfolio BTS SIO SLAM">
+  <meta property="og:description" content="Développement d'applications, bases de données, cybersécurité et correspondance avec l'épreuve E4 du BTS SIO.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Sora:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header class="top">
-    <nav class="nav">
-      <div class="nav__brand">killian<span class="blink">_</span>nkounkou</div>
-      <ul class="nav__links">
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="#" class="nav__brand">killian<span class="blink">_</span>nkounkou</a>
+      <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Ouvrir le menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav__links" id="navLinks">
         <li><a href="#about"><span class="idx">01</span>profil</a></li>
         <li><a href="#skills"><span class="idx">02</span>compétences</a></li>
         <li><a href="#experience"><span class="idx">03</span>expérience</a></li>
         <li><a href="#projects"><span class="idx">04</span>projets</a></li>
-        <li><a href="#veille"><span class="idx">05</span>veille</a></li>
-        <li><a href="#contact"><span class="idx">06</span>contact</a></li>
+        <li><a href="#e4-matrice"><span class="idx">05</span>épreuve E4</a></li>
+        <li><a href="#veille"><span class="idx">06</span>veille</a></li>
+        <li><a href="#contact"><span class="idx">07</span>contact</a></li>
       </ul>
     </nav>
   </header>
@@ -31,20 +39,21 @@
         <div class="terminal" aria-hidden="true">
           <div class="terminal__bar"><span></span><span></span><span></span></div>
           <div class="terminal__body">
-            <div class="line out" id="typedRole"></div>
+            <div class="line"><span class="prompt">killian@bts-sio:~$</span> whoami</div>
+            <div class="line out"><span id="typedRole"></span><span class="terminal__cursor"></span></div>
           </div>
         </div>
         <h1 class="hero__title" id="heroName">Killian Nkounkou</h1>
         <p class="hero__tagline" id="heroTagline"></p>
         <div class="hero__meta">
-          <span>●</span>
+          <span class="status-dot">●</span>
           <span id="heroAvailability"></span>
         </div>
         <div class="hero__actions">
           <a class="btn btn--primary" id="ctaCv" href="#" download>Télécharger le CV</a>
-          <a class="btn" id="ctaGithub" href="#" target="_blank" rel="noopener">Voir le GitHub</a>
-          <a class="btn" href="https://linkedin.com" target="_blank" rel="noopener noreferrer">Voir le Linkedin</a>
-          <a class="btn" href="#contact">Contact</a>
+          <a class="btn" id="ctaGithub" href="https://github.com/killian-nkounkou" target="_blank" rel="noopener noreferrer">GitHub (killian-nkounkou)</a>
+          <a class="btn" id="ctaLinkedin" href="#" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a class="btn" href="#e4-matrice">Tableau E4</a>
         </div>
       </div>
     </section>
@@ -54,18 +63,19 @@
       <div class="wrap">
         <div class="path"><span>~</span><span class="sep">/</span><span class="cur">profil</span></div>
         <div class="module__head" style="margin-top:0.8rem;">
-          <h2>Profil</h2>
+          <h2>Profil &amp; Parcours</h2>
         </div>
         <div class="about__grid">
           <div class="about__text">
             <p id="summaryText"></p>
-          </div>
-          <div>
-            <ul class="edu-list" id="eduList"></ul>
+            <div class="soft-skills" id="softSkillsList"></div>
             <div class="goal-card">
               <div class="path"><span class="cur" id="goalTitle"></span></div>
               <p style="margin:0;color:var(--text-muted);font-size:0.92rem;" id="goalDetail"></p>
             </div>
+          </div>
+          <div>
+            <ul class="edu-list" id="eduList"></ul>
           </div>
         </div>
       </div>
@@ -76,8 +86,8 @@
       <div class="wrap">
         <div class="path"><span>~</span><span class="sep">/</span><span class="cur">compétences</span></div>
         <div class="module__head" style="margin-top:0.8rem;">
-          <h2>Compétences</h2>
-          <p>Acquises en formation (BTS SIO SLAM), en stage et en projets personnels.</p>
+          <h2>Compétences techniques</h2>
+          <p>Acquises en formation (BTS SIO SLAM), en stage et sur mes dépôts GitHub.</p>
         </div>
         <div class="skills" id="skillsGrid"></div>
       </div>
@@ -94,15 +104,38 @@
       </div>
     </section>
 
-    <!-- PROJETS -->
+    <!-- PROJETS DÉTAILLÉS -->
     <section class="module" id="projects">
       <div class="wrap">
         <div class="path"><span>~</span><span class="sep">/</span><span class="cur">projets</span></div>
         <div class="module__head" style="margin-top:0.8rem;">
-          <h2>Projets</h2>
-          <p>Une sélection de projets réalisés en formation, en stage ou en dehors des cours.</p>
+          <h2>Projets &amp; Réalisations (Stage &amp; GitHub)</h2>
+          <p>Présentation détaillée des applications et sites réalisés : contexte, fonctionnalités clés, choix techniques, liens directs vers les dépôts GitHub et compétences E4 mobilisées.</p>
         </div>
         <div class="projects" id="projectsList"></div>
+      </div>
+    </section>
+
+    <!-- ÉPREUVE E4 — CORRESPONDANCE & SYNTHÈSE -->
+    <section class="module" id="e4-matrice">
+      <div class="wrap">
+        <div class="path"><span>~</span><span class="sep">/</span><span class="cur">epreuve-e4</span></div>
+        <div class="module__head" style="margin-top:0.8rem;">
+          <h2 id="e4Title"></h2>
+          <p id="e4Subtitle"></p>
+        </div>
+        <div class="e4-table-wrap">
+          <table class="e4-table" id="e4Table">
+            <thead>
+              <tr>
+                <th>Bloc / Compétence BTS SIO (E4)</th>
+                <th>Attendus du référentiel</th>
+                <th>Preuves &amp; Réalisations (Stage / GitHub / Veille)</th>
+              </tr>
+            </thead>
+            <tbody id="e4TableBody"></tbody>
+          </table>
+        </div>
       </div>
     </section>
 
@@ -114,12 +147,13 @@
           <h2>Veille technologique</h2>
         </div>
         <div class="veille-card">
-          <span class="veille-card__tag">SÉCURITÉ</span>
+          <span class="veille-card__tag">CYBERSÉCURITÉ</span>
           <div>
             <h3 id="veilleSubject"></h3>
             <p id="veilleSummary"></p>
-            <div style="margin-top: 1rem;">
-              <a class="btn btn--primary" href="VEILLE%20INFORMATIONNELLE.pptx" download>Télécharger la présentation (.pptx)</a>
+            <ul class="veille-highlights" id="veilleHighlights"></ul>
+            <div class="veille-actions">
+              <a class="btn btn--primary" id="veilleDownload" href="VEILLE_INFORMATIONNELLE_v2.pptx" download>Télécharger le support (.pptx)</a>
             </div>
           </div>
         </div>
@@ -132,7 +166,7 @@
         <div class="path"><span>~</span><span class="sep">/</span><span class="cur">contact</span></div>
         <div class="module__head" style="margin-top:0.8rem;">
           <h2>Contact</h2>
-          <p>N'hésitez pas à me contacter pour toute opportunité de stage.</p>
+          <p>Disponible pour échanger autour d'une opportunité de stage ou d'un projet technique.</p>
         </div>
         <div class="contact__grid" id="contactGrid"></div>
       </div>
@@ -141,7 +175,7 @@
 
   <footer>
     <div class="wrap">
-      Site conçu et développé par Killian Nkounkou — dernière mise à jour 13/11/2026
+      Site conçu et développé par Killian Nkounkou — mis à jour en <span id="lastUpdate">décembre 2026</span>
     </div>
   </footer>
 
