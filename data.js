@@ -20,6 +20,7 @@ const PORTFOLIO_DATA = {
     github: "https://github.com/killian-nkounkou",
     linkedin: "https://www.linkedin.com/in/killian-nkounkou",
     cvFile: "CV_Killian-Nkounkou.pdf",
+    e4File: "Tableau_Synthese_E4_Killian_Nkounkou.pdf",
     availability: "Recherche un stage de développeur d'applications (2ᵉ année BTS SIO SLAM)",
     summary: "Étudiant en 2ᵉ année de BTS SIO option SLAM (Solutions Logicielles et Applications Métiers) au Lycée Benjamin Franklin d'Orléans, je présente ici mes réalisations en stage et mes dépôts GitHub en lien direct avec les compétences évaluées lors de l'épreuve E4.",
     softSkills: ["Autonome", "Esprit analytique", "Créatif", "Curieux", "Travail en équipe (SCRUM)"]
@@ -102,9 +103,10 @@ const PORTFOLIO_DATA = {
       ]
     },
     {
-      category: "Veille & Communication",
+      category: "Veille, IA & Communication",
       e4Bloc: "E4 • Développement professionnel",
       skills: [
+        { name: "Vibe-coding & IA générative (audit/itérations)", proof: "Mode-projection" },
         { name: "Veille cybersécurité (FIDO2 / ANSSI)", proof: "Support .pptx" },
         { name: "Français (natif)", proof: "Rédaction / Oral" },
         { name: "Anglais (Niveau B1 — technique)", proof: "Doc / GitHub" }
@@ -206,15 +208,15 @@ const PORTFOLIO_DATA = {
     {
       title: "Mode-Projection — Application de projection & régie scénique",
       period: "2026",
-      context: "Projet collaboratif • Dépôt GitHub",
-      description: "Application de présentation et de projection multi-langue destinée à l'affichage scénique (paroles, textes, régie vidéo et flux OBS Studio).",
+      context: "Projet collaboratif • Vibe-coding (IA) • Dépôt GitHub",
+      description: "Application de présentation et de projection multi-langue destinée à l'affichage scénique (paroles, textes, régie vidéo et flux OBS Studio), conçue via une approche de vibe-coding (prototypage rapide et itératif assisté par IA).",
       highlights: [
-        "Gestion et affichage dynamique d'une bibliothèque de contenus (chants, textes structurés) avec interface de contrôle.",
-        "Support de l'internationalisation (FR/EN) et adaptation aux contraintes de diffusion vidéo (intégration OBS Studio).",
-        "Travail collaboratif versionné sur GitHub avec séparation modulaire des responsabilités."
+        "Prototypage rapide et développement itératif assisté par IA (vibe-coding) : rédaction de prompts techniques ciblés, audit du code généré, débogage et validation fonctionnelle.",
+        "Gestion et affichage dynamique d'une bibliothèque de contenus (chants, textes structurés, import XML/JSON) avec interface de contrôle inspirée de ProPresenter.",
+        "Support de l'internationalisation (FR/EN), intégration OBS Studio et travail collaboratif versionné sur GitHub."
       ],
-      e4Competences: "E4 : Travailler en mode projet • Mettre à disposition un service informatique • Répondre aux incidents et demandes",
-      stack: ["JavaScript", "HTML5", "CSS3", "JSON/XML", "OBS Studio", "Git"],
+      e4Competences: "E4 : Travailler en mode projet • Mettre à disposition un service informatique • Organiser son développement professionnel",
+      stack: ["Vibe-coding (IA)", "HTML5 / CSS3", "JavaScript (ES6+)", "JSON / XML (LocalStorage)", "OBS Studio", "Git"],
       link: "",
       repo: "https://github.com/killian-nkounkou/Mode-projection"
     },
@@ -260,7 +262,7 @@ const PORTFOLIO_DATA = {
       {
         bloc: "Travailler en mode projet",
         attendus: "Analyser les objectifs et modalités d'organisation, planifier les activités et évaluer les indicateurs de suivi.",
-        preuves: "Développement collaboratif sur le dépôt Mode-projection et conduite du projet gsbv_2026 avec méthode SCRUM, Trello et GanttProject."
+        preuves: "Développement collaboratif par vibe-coding (prototypage itératif assisté par IA, revue et intégration) sur le dépôt Mode-projection ; conduite du projet gsbv_2026 avec méthode SCRUM, Trello et GanttProject."
       },
       {
         bloc: "Mettre à disposition un service informatique",

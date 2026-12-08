@@ -38,6 +38,12 @@
   const ctaCv = document.getElementById("ctaCv");
   if (ctaCv) ctaCv.href = d.profile.cvFile;
 
+  const ctaE4Pdf = document.getElementById("ctaE4Pdf");
+  if (ctaE4Pdf && d.profile.e4File) ctaE4Pdf.href = d.profile.e4File;
+
+  const e4MatrixPdf = document.getElementById("e4MatrixPdf");
+  if (e4MatrixPdf && d.profile.e4File) e4MatrixPdf.href = d.profile.e4File;
+
   const ctaGithub = document.getElementById("ctaGithub");
   if (ctaGithub) ctaGithub.href = d.profile.github;
 
