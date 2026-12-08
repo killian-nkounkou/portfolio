@@ -140,7 +140,7 @@ const PORTFOLIO_DATA = {
 
   educationGoal: {
     title: "Poursuite d'études envisagée",
-    detail: "Licence MIAGE (Méthodes Informatiques Appliquées à la Gestion des Entreprises)"
+    detail: "Licence Professionnelle (L3 Pro) Métiers de l'informatique — Administration et sécurité des systèmes et réseaux"
   },
 
   // ---------------------------------------------------------------
@@ -272,7 +272,7 @@ const PORTFOLIO_DATA = {
       {
         bloc: "Organiser son développement professionnel",
         attendus: "Mettre en place une veille informationnelle, gérer son identité professionnelle et construire son projet.",
-        preuves: "Veille technologique sur l'évolution des méthodes d'authentification (Passkeys FIDO2, MFA Fatigue ANSSI, biométrie comportementale + support .pptx), profil GitHub actif et poursuite d'études en Licence MIAGE."
+        preuves: "Veille technologique sur l'évolution des méthodes d'authentification (Passkeys FIDO2, MFA Fatigue ANSSI, biométrie comportementale + support .pptx), profil GitHub actif et poursuite d'études en L3 Pro Métiers de l'informatique — Administration et sécurité des systèmes et réseaux."
       }
     ]
   },
@@ -290,4 +290,3 @@ const PORTFOLIO_DATA = {
     ],
     articlePage: "VEILLE_INFORMATIONNELLE_v2.pptx"
   }
-};
