@@ -280,28 +280,59 @@ section.module{
 .edu-item .detail{ color: var(--text-muted); font-size: 0.84rem; margin-top: 0.25em; }
 
 /* ---------------------------------------------------------------
-   COMPÉTENCES
+   COMPÉTENCES (AVEC LIEN E4)
    --------------------------------------------------------------- */
 .skills{
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
   gap: 1px;
   background: var(--line);
   border: 1px solid var(--line);
 }
-.skill-group{ background: var(--panel); padding: 1.2rem 1.3rem; }
-.skill-group h3{
-  font-family: var(--font-mono); font-size: 0.78rem;
-  color: var(--amber);
-  letter-spacing: 0.02em; margin-bottom: 0.9rem;
-  padding-bottom: 0.6rem; border-bottom: 1px solid var(--line);
+.skill-group{
+  background: var(--panel);
+  padding: 1.25rem 1.35rem;
+  display: flex;
+  flex-direction: column;
 }
-.skill-group ul{ list-style: none; margin: 0; padding: 0; }
+.skill-group h3{
+  font-family: var(--font-mono); font-size: 0.82rem;
+  color: var(--amber);
+  letter-spacing: 0.02em; margin-bottom: 0.45rem;
+}
+.skill-group__e4{
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.71rem;
+  color: var(--ok);
+  background: var(--panel-2);
+  border: 1px solid var(--line);
+  border-left: 2px solid var(--ok);
+  padding: 0.22rem 0.5rem;
+  margin-bottom: 0.85rem;
+  line-height: 1.35;
+}
+.skill-group ul{
+  list-style: none; margin: 0; padding: 0.65rem 0 0;
+  border-top: 1px solid var(--line);
+}
 .skill-group li{
-  font-size: 0.9rem; padding: 0.25rem 0; color: var(--text);
+  font-size: 0.88rem; padding: 0.32rem 0; color: var(--text);
+  display: flex; align-items: baseline; justify-content: space-between; gap: 0.6rem;
+}
+.skill-name{
   display: flex; align-items: center; gap: 0.55em;
 }
-.skill-group li::before{ content: ""; width: 5px; height: 5px; background: var(--teal); flex: none; }
+.skill-name::before{
+  content: ""; width: 5px; height: 5px; background: var(--teal); flex: none;
+}
+.skill-proof{
+  font-family: var(--font-mono);
+  font-size: 0.69rem;
+  color: var(--text-muted);
+  text-align: right;
+  flex-shrink: 0;
+}
 
 /* ---------------------------------------------------------------
    EXPÉRIENCE

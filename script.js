@@ -87,15 +87,32 @@
   if (document.getElementById("goalTitle")) document.getElementById("goalTitle").textContent = d.educationGoal.title;
   if (document.getElementById("goalDetail")) document.getElementById("goalDetail").textContent = d.educationGoal.detail;
 
-  // ---- COMPÉTENCES -----------------------------------------------
+  // ---- COMPÉTENCES (AVEC LIEN E4) --------------------------------
   const skillsGrid = document.getElementById("skillsGrid");
   if (skillsGrid) {
     d.skillGroups.forEach(group => {
       const wrap = el("div", "skill-group");
       const h3 = el("h3", null, group.category);
-      const ul = el("ul");
-      group.skills.forEach(s => ul.appendChild(el("li", null, s)));
       wrap.appendChild(h3);
+
+      if (group.e4Bloc) {
+        const e4Badge = el("a", "skill-group__e4", group.e4Bloc);
+        e4Badge.href = "#e4-matrice";
+        e4Badge.title = "Voir le détail dans le tableau E4";
+        wrap.appendChild(e4Badge);
+      }
+
+      const ul = el("ul");
+      group.skills.forEach(s => {
+        const li = el("li");
+        if (typeof s === "string") {
+          li.innerHTML = `<span class="skill-name">${s}</span>`;
+        } else {
+          const proofHtml = s.proof ? `<span class="skill-proof">${s.proof}</span>` : "";
+          li.innerHTML = `<span class="skill-name">${s.name}</span>${proofHtml}`;
+        }
+        ul.appendChild(li);
+      });
       wrap.appendChild(ul);
       skillsGrid.appendChild(wrap);
     });

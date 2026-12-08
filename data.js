@@ -1,8 +1,8 @@
 /*
   data.js — CONTENU DU PORTFOLIO & ÉPREUVE E4
   ============================================
-  Centralise les informations de profil, compétences, expériences,
-  projets détaillés (stage + dépôts GitHub), correspondance E4 et veille.
+  Centralise les informations de profil, compétences (reliées aux blocs E4),
+  expériences, projets détaillés (stage + dépôts GitHub), matrice E4 et veille.
 */
 
 const PORTFOLIO_DATA = {
@@ -26,40 +26,89 @@ const PORTFOLIO_DATA = {
   },
 
   // ---------------------------------------------------------------
-  // COMPÉTENCES TECHNIQUES
+  // COMPÉTENCES TECHNIQUES (RELIÉES AUX COMPÉTENCES E4)
   // ---------------------------------------------------------------
   skillGroups: [
     {
       category: "Développement Web",
-      skills: ["PHP (PDO / MVC)", "JavaScript (ES6+)", "HTML5 / CSS3", "jQuery & Ajax", "Bootstrap", "CodeIgniter"]
+      e4Bloc: "E4 • Présence en ligne & Mise à disposition",
+      skills: [
+        { name: "PHP (PDO / MVC)", proof: "gsbv_2026" },
+        { name: "JavaScript (ES6+)", proof: "Mode-projection" },
+        { name: "HTML5 / CSS3", proof: "Signal Net 41" },
+        { name: "jQuery & Ajax", proof: "Formation SLAM" },
+        { name: "Bootstrap & CodeIgniter", proof: "Formation SLAM" }
+      ]
     },
     {
       category: "POO & Développement Mobile",
-      skills: ["Java", "Python", "Android Studio (XML)", "JUnit (Tests unitaires)", "SonarQube"]
+      e4Bloc: "E4 • Mise à disposition d'un service",
+      skills: [
+        { name: "Java & JUnit (tests)", proof: "Formation SLAM" },
+        { name: "Python", proof: "Scripts & CTF" },
+        { name: "Android Studio (XML)", proof: "Formation SLAM" },
+        { name: "SonarQube (qualité)", proof: "Patrimoine IT" }
+      ]
     },
     {
       category: "Bases de données (SGBDR)",
-      skills: ["MySQL", "MariaDB", "SQL Server", "SQLite"]
+      e4Bloc: "E4 • Gérer le patrimoine informatique",
+      skills: [
+        { name: "MySQL", proof: "gsbv_2026" },
+        { name: "MariaDB", proof: "Environnement dev" },
+        { name: "SQL Server", proof: "Formation SLAM" },
+        { name: "SQLite", proof: "Mobile / Local" }
+      ]
     },
     {
       category: "Conception & Gestion de projet",
-      skills: ["Merise (MCD / MLD)", "UML", "Méthode Agile SCRUM", "Trello", "GanttProject"]
+      e4Bloc: "E4 • Travailler en mode projet",
+      skills: [
+        { name: "Merise (MCD / MLD)", proof: "gsbv_2026" },
+        { name: "UML", proof: "Conception" },
+        { name: "Méthode Agile SCRUM", proof: "Mode-projection" },
+        { name: "Trello & GanttProject", proof: "Suivi & planning" }
+      ]
     },
     {
       category: "Cybersécurité & Droit IT",
-      skills: ["Requêtes préparées (anti-SQLi)", "Hachage sécurisé", "Jetons JWT & CSRF", "Conformité RGPD"]
+      e4Bloc: "E4 • Patrimoine IT & Présence en ligne",
+      skills: [
+        { name: "Requêtes préparées (anti-SQLi)", proof: "gsbv_2026" },
+        { name: "Hachage & sessions sécurisées", proof: "Auth / Web" },
+        { name: "Jetons JWT & CSRF", proof: "Sécurité web" },
+        { name: "Conformité RGPD & HTTPS", proof: "Signal Net 41" }
+      ]
     },
     {
       category: "CMS & Outils Métier",
-      skills: ["WordPress & WooCommerce", "GLPI (Gestion de parc)", "Composer", "Doxygen"]
+      e4Bloc: "E4 • Support, incidents & patrimoine IT",
+      skills: [
+        { name: "GLPI (Gestion de parc / tickets)", proof: "Incidents" },
+        { name: "WordPress & WooCommerce", proof: "Présence en ligne" },
+        { name: "Composer", proof: "Dépendances PHP" },
+        { name: "Doxygen", proof: "Documentation" }
+      ]
     },
     {
-      category: "Environnement & DevOps",
-      skills: ["Git / GitHub (Sublime Merge)", "VS Code & Eclipse IDE", "XAMPP", "Linux / Windows / macOS", "VirtualBox"]
+      category: "Environnement & Versioning",
+      e4Bloc: "E4 • Patrimoine IT & Déploiement",
+      skills: [
+        { name: "Git / GitHub (Sublime Merge)", proof: "3 dépôts actifs" },
+        { name: "VS Code & Eclipse IDE", proof: "Développement" },
+        { name: "XAMPP & Hébergement Web", proof: "Signal Net 41" },
+        { name: "Linux / Windows / macOS", proof: "Multi-OS" },
+        { name: "VirtualBox", proof: "Virtualisation" }
+      ]
     },
     {
-      category: "Langues",
-      skills: ["Français (natif)", "Anglais (Niveau B1 — technique)"]
+      category: "Veille & Communication",
+      e4Bloc: "E4 • Développement professionnel",
+      skills: [
+        { name: "Veille cybersécurité (FIDO2 / ANSSI)", proof: "Support .pptx" },
+        { name: "Français (natif)", proof: "Rédaction / Oral" },
+        { name: "Anglais (Niveau B1 — technique)", proof: "Doc / GitHub" }
+      ]
     }
   ],
 
@@ -201,7 +250,7 @@ const PORTFOLIO_DATA = {
       {
         bloc: "Répondre aux incidents et demandes d'assistance",
         attendus: "Collecter, suivre et orienter les demandes, analyser les incidents et résoudre les dysfonctionnements.",
-        preuves: "Analyse et correction de bugs PHP/SQL et d'affichage sur gsbv_2026 et Mode-projection ; tests de formulaires et suivi des tickets sur Trello."
+        preuves: "Analyse et correction de bugs PHP/SQL et d'affichage sur gsbv_2026 et Mode-projection ; tests de formulaires et suivi des tickets sur Trello / GLPI."
       },
       {
         bloc: "Développer la présence en ligne de l'organisation",
