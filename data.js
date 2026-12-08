@@ -76,7 +76,7 @@ const PORTFOLIO_DATA = {
       e4Bloc: "E4 • Patrimoine IT & Présence en ligne",
       skills: [
         { name: "Requêtes préparées (anti-SQLi)", proof: "gsbv_2026" },
-        { name: "Hachage & sessions sécurisées", proof: "Auth / Web" },
+        { name: "Hachage & sessions sécurisées", proof: "PassionHub" },
         { name: "Jetons JWT & CSRF", proof: "Sécurité web" },
         { name: "Conformité RGPD & HTTPS", proof: "Signal Net 41" }
       ]
@@ -95,7 +95,7 @@ const PORTFOLIO_DATA = {
       category: "Environnement & Versioning",
       e4Bloc: "E4 • Patrimoine IT & Déploiement",
       skills: [
-        { name: "Git / GitHub (Sublime Merge)", proof: "3 dépôts actifs" },
+        { name: "Git / GitHub (Sublime Merge)", proof: "4 dépôts actifs" },
         { name: "VS Code & Eclipse IDE", proof: "Développement" },
         { name: "XAMPP & Hébergement Web", proof: "Signal Net 41" },
         { name: "Linux / Windows / macOS", proof: "Multi-OS" },
@@ -221,6 +221,21 @@ const PORTFOLIO_DATA = {
       repo: "https://github.com/killian-nkounkou/Mode-projection"
     },
     {
+      title: "PassionHub — Plateforme web communautaire & authentification",
+      period: "2025 — 2026",
+      context: "Projet BTS SIO SLAM (1ʳᵉ année) • Dépôt GitHub",
+      description: "Application web dynamique développée en PHP/PDO et MySQL permettant le partage de contenus thématiques avec gestion complète des utilisateurs, authentification sécurisée et administration.",
+      highlights: [
+        "Conception de la base de données relationnelle sous MySQL et accès aux données via PHP / PDO avec requêtes préparées.",
+        "Implémentation de l'inscription, de la connexion sécurisée (hachage des mots de passe, gestion des sessions PHP) et des droits d'accès.",
+        "Structuration claire du code et documentation technique en vue de la revue de code de 1ʳᵉ année BTS SIO."
+      ],
+      e4Competences: "E4 : Gérer le patrimoine informatique • Développer la présence en ligne • Mettre à disposition un service informatique",
+      stack: ["PHP", "PDO", "MySQL", "HTML5", "CSS3", "Git"],
+      link: "",
+      repo: "https://github.com/killian-nkounkou/Passion-hub"
+    },
+    {
       title: "Portfolio & Dossier de Veille Technologique",
       period: "2026",
       context: "Projet personnel • Dépôt GitHub",
@@ -247,7 +262,7 @@ const PORTFOLIO_DATA = {
       {
         bloc: "Gérer le patrimoine informatique",
         attendus: "Recenser et identifier les ressources, exploiter des référentiels, normes et standards, vérifier les conditions de continuité et de sécurité.",
-        preuves: "Modélisation Merise (MCD/MLD) & bases MySQL sur gsbv_2026 ; gestion de version collaborative sur GitHub (gsbv_2026, Mode-projection, portfolio) ; requêtes préparées PDO et conformité RGPD."
+        preuves: "Modélisation Merise (MCD/MLD) & bases MySQL sur gsbv_2026 et PassionHub ; gestion de version sur GitHub (Passion-hub, gsbv_2026, Mode-projection, portfolio) ; requêtes préparées PDO, hachage et conformité RGPD."
       },
       {
         bloc: "Répondre aux incidents et demandes d'assistance",
