@@ -300,7 +300,7 @@ section.module{
   color: var(--amber);
   letter-spacing: 0.02em; margin-bottom: 0.45rem;
 }
-.skill-group__e4{
+.skill-group__e5{
   display: inline-block;
   font-family: var(--font-mono);
   font-size: 0.71rem;
@@ -377,7 +377,7 @@ section.module{
   color: var(--text); font-size: 0.89rem; max-width: 68ch;
 }
 .project__bullets li{ margin-bottom: 0.3em; }
-.project__e4{
+.project__e5{
   font-family: var(--font-mono); font-size: 0.76rem;
   color: var(--ok); margin-bottom: 0.85rem;
 }
@@ -397,18 +397,18 @@ section.module{
 /* ---------------------------------------------------------------
    TABLEAU ÉPREUVE E4
    --------------------------------------------------------------- */
-.e4-table-wrap{
+.e5-table-wrap{
   overflow-x: auto;
   border: 1px solid var(--line);
   background: var(--panel);
 }
-.e4-table{
+.e5-table{
   width: 100%;
   border-collapse: collapse;
   font-size: 0.89rem;
   text-align: left;
 }
-.e4-table th{
+.e5-table th{
   font-family: var(--font-mono);
   font-size: 0.78rem;
   color: var(--amber);
@@ -416,21 +416,21 @@ section.module{
   padding: 0.9rem 1rem;
   border-bottom: 1px solid var(--line);
 }
-.e4-table td{
+.e5-table td{
   padding: 0.9rem 1rem;
   border-bottom: 1px solid var(--line-soft);
   vertical-align: top;
   color: var(--text);
 }
-.e4-table tr:last-child td{ border-bottom: none; }
-.e4-table td:first-child{
+.e5-table tr:last-child td{ border-bottom: none; }
+.e5-table td:first-child{
   font-family: var(--font-mono);
   font-size: 0.82rem;
   color: var(--teal);
   font-weight: 500;
   min-width: 210px;
 }
-.e4-table td:nth-child(2){
+.e5-table td:nth-child(2){
   color: var(--text-muted);
   min-width: 220px;
 }

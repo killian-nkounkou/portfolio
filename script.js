@@ -38,11 +38,11 @@
   const ctaCv = document.getElementById("ctaCv");
   if (ctaCv) ctaCv.href = d.profile.cvFile;
 
-  const ctaE4Pdf = document.getElementById("ctaE4Pdf");
-  if (ctaE4Pdf && d.profile.e4File) ctaE4Pdf.href = d.profile.e4File;
+  const ctaE5Pdf = document.getElementById("ctaE5Pdf");
+  if (ctaE5Pdf && d.profile.e5File) ctaE5Pdf.href = d.profile.e5File;
 
-  const e4MatrixPdf = document.getElementById("e4MatrixPdf");
-  if (e4MatrixPdf && d.profile.e4File) e4MatrixPdf.href = d.profile.e4File;
+  const e5MatrixPdf = document.getElementById("e5MatrixPdf");
+  if (e5MatrixPdf && d.profile.e5File) e5MatrixPdf.href = d.profile.e5File;
 
   const ctaGithub = document.getElementById("ctaGithub");
   if (ctaGithub) ctaGithub.href = d.profile.github;
@@ -101,11 +101,11 @@
       const h3 = el("h3", null, group.category);
       wrap.appendChild(h3);
 
-      if (group.e4Bloc) {
-        const e4Badge = el("a", "skill-group__e4", group.e4Bloc);
-        e4Badge.href = "#e4-matrice";
-        e4Badge.title = "Voir le détail dans le tableau E4";
-        wrap.appendChild(e4Badge);
+      if (group.e5Bloc) {
+        const e5Badge = el("a", "skill-group__e5", group.e5Bloc);
+        e5Badge.href = "#e5-matrice";
+        e5Badge.title = "Voir le détail dans le tableau E5";
+        wrap.appendChild(e5Badge);
       }
 
       const ul = el("ul");
@@ -158,7 +158,7 @@
       const bulletsHtml = (p.highlights && p.highlights.length)
         ? `<ul class="project__bullets">${p.highlights.map(h => `<li>${h}</li>`).join("")}</ul>`
         : "";
-      const e4Html = p.e4Competences ? `<div class="project__e4">${p.e4Competences}</div>` : "";
+      const e5Html = p.e5Competences ? `<div class="project__e5">${p.e5Competences}</div>` : "";
 
       let links = "";
       if (p.link) links += `<a href="${p.link}" target="_blank" rel="noopener noreferrer">Voir en ligne →</a>`;
@@ -173,7 +173,7 @@
           <h3 class="project__title">${p.title}</h3>
           <p class="project__desc">${p.description}</p>
           ${bulletsHtml}
-          ${e4Html}
+          ${e5Html}
           <div class="stack">${stack}</div>
         </div>
         <div class="project__links">${links}</div>
@@ -183,14 +183,14 @@
   }
 
   // ---- ÉPREUVE E4 ------------------------------------------------
-  if (d.e4) {
-    if (document.getElementById("e4Title")) document.getElementById("e4Title").textContent = d.e4.title;
-    if (document.getElementById("e4Subtitle")) document.getElementById("e4Subtitle").textContent = d.e4.subtitle;
+  if (d.e5) {
+    if (document.getElementById("e5Title")) document.getElementById("e5Title").textContent = d.e5.title;
+    if (document.getElementById("e5Subtitle")) document.getElementById("e5Subtitle").textContent = d.e5.subtitle;
 
-    const tbody = document.getElementById("e4TableBody");
-    if (tbody && d.e4.rows) {
+    const tbody = document.getElementById("e5TableBody");
+    if (tbody && d.e5.rows) {
       tbody.innerHTML = "";
-      d.e4.rows.forEach(row => {
+      d.e5.rows.forEach(row => {
         const tr = el("tr");
         tr.innerHTML = `
           <td>${row.bloc}</td>

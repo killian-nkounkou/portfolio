@@ -1,8 +1,8 @@
 /*
-  data.js — CONTENU DU PORTFOLIO & ÉPREUVE E5
+  data.js — CONTENU DU PORTFOLIO & ÉPREUVE E4
   ============================================
   Centralise les informations de profil, compétences (reliées aux blocs E5),
-  expériences, projets détaillés (stage + dépôts GitHub), matrice E4 et veille.
+  expériences, projets détaillés (stage + dépôts GitHub), matrice E5 et veille.
 */
 
 const PORTFOLIO_DATA = {
@@ -20,9 +20,9 @@ const PORTFOLIO_DATA = {
     github: "https://github.com/killian-nkounkou",
     linkedin: "https://www.linkedin.com/in/killian-nkounkou",
     cvFile: "CV_Killian-Nkounkou.pdf",
-    e4File: "Tableau_Synthese_E5_Killian_Nkounkou.pdf",
+    e5File: "Tableau_Synthese_E5_Killian_Nkounkou.pdf",
     availability: "2ᵉ année BTS SIO SLAM (2025 — 2027) • Candidat L3 Pro Administration & Sécurité des Systèmes et Réseaux",
-    summary: "Étudiant en 2ᵉ année de BTS SIO option SLAM (Solutions Logicielles et Applications Métiers) au Lycée Benjamin Franklin d'Orléans, je présente ici mes réalisations en stage et mes dépôts GitHub en lien direct avec les compétences évaluées lors de l'épreuve E4.",
+    summary: "Étudiant en 2ᵉ année de BTS SIO option SLAM (Solutions Logicielles et Applications Métiers) au Lycée Benjamin Franklin d'Orléans, je présente ici mes réalisations en stage et mes dépôts GitHub en lien direct avec les compétences évaluées lors de l'épreuve E5.",
     softSkills: ["Autonome", "Esprit analytique", "Créatif", "Curieux", "Travail en équipe (SCRUM)"]
   },
 
@@ -32,7 +32,7 @@ const PORTFOLIO_DATA = {
   skillGroups: [
     {
       category: "Développement Web",
-      e4Bloc: "E4 • Présence en ligne & Mise à disposition",
+      e5Bloc: "E5 • Présence en ligne & Mise à disposition",
       skills: [
         { name: "PHP (PDO / MVC)", proof: "gsbv_2026" },
         { name: "JavaScript (ES6+)", proof: "Mode-projection" },
@@ -43,7 +43,7 @@ const PORTFOLIO_DATA = {
     },
     {
       category: "POO & Développement Mobile",
-      e4Bloc: "E5 • Mise à disposition d'un service",
+      e5Bloc: "E5 • Mise à disposition d'un service",
       skills: [
         { name: "Java & JUnit (tests)", proof: "Formation SLAM" },
         { name: "Python", proof: "Scripts & CTF" },
@@ -53,7 +53,7 @@ const PORTFOLIO_DATA = {
     },
     {
       category: "Bases de données (SGBDR)",
-      e4Bloc: "E5 • Gérer le patrimoine informatique",
+      e5Bloc: "E5 • Gérer le patrimoine informatique",
       skills: [
         { name: "MySQL", proof: "gsbv_2026" },
         { name: "MariaDB", proof: "Environnement dev" },
@@ -63,7 +63,7 @@ const PORTFOLIO_DATA = {
     },
     {
       category: "Conception & Gestion de projet",
-      e4Bloc: "E5 • Travailler en mode projet",
+      e5Bloc: "E5 • Travailler en mode projet",
       skills: [
         { name: "Merise (MCD / MLD)", proof: "gsbv_2026" },
         { name: "UML", proof: "Conception" },
@@ -73,7 +73,7 @@ const PORTFOLIO_DATA = {
     },
     {
       category: "Cybersécurité & Droit IT",
-      e4Bloc: "E5 • Patrimoine IT & Présence en ligne",
+      e5Bloc: "E5 • Patrimoine IT & Présence en ligne",
       skills: [
         { name: "Requêtes préparées (anti-SQLi)", proof: "gsbv_2026" },
         { name: "Hachage & sessions sécurisées", proof: "PassionHub" },
@@ -83,7 +83,7 @@ const PORTFOLIO_DATA = {
     },
     {
       category: "CMS & Outils Métier",
-      e4Bloc: "E5 • Support, incidents & patrimoine IT",
+      e5Bloc: "E5 • Support, incidents & patrimoine IT",
       skills: [
         { name: "GLPI (Gestion de parc / tickets)", proof: "Incidents" },
         { name: "WordPress & WooCommerce", proof: "Présence en ligne" },
@@ -93,7 +93,7 @@ const PORTFOLIO_DATA = {
     },
     {
       category: "Environnement & Versioning",
-      e4Bloc: "E5 • Patrimoine IT & Déploiement",
+      e5Bloc: "E5 • Patrimoine IT & Déploiement",
       skills: [
         { name: "Git / GitHub (Sublime Merge)", proof: "4 dépôts actifs" },
         { name: "VS Code & Eclipse IDE", proof: "Développement" },
@@ -104,7 +104,7 @@ const PORTFOLIO_DATA = {
     },
     {
       category: "Veille, IA & Communication",
-      e4Bloc: "E5 • Développement professionnel",
+      e5Bloc: "E5 • Développement professionnel",
       skills: [
         { name: "Vibe-coding & IA générative (audit/itérations)", proof: "Mode-projection" },
         { name: "Veille cybersécurité (FIDO2 / ANSSI)", proof: "Support .pptx" },
@@ -185,7 +185,7 @@ const PORTFOLIO_DATA = {
         "Sécurisation des formulaires et mise en place du certificat SSL (HTTPS) lors de la configuration de l'hébergement.",
         "Création de supports de communication (flyers) et déploiement des profils sur les réseaux sociaux."
       ],
-      e4Competences: "E5 : Développer la présence en ligne de l'organisation • Mettre à disposition un service informatique",
+      e5Competences: "E5 : Développer la présence en ligne de l'organisation • Mettre à disposition un service informatique",
       stack: ["HTML5", "CSS3", "PHP", "JavaScript", "Sécurité Web", "Hébergement"],
       link: "https://www.signal-net.fr",
       repo: ""
@@ -200,7 +200,7 @@ const PORTFOLIO_DATA = {
         "Développement des fonctionnalités CRUD en PHP / PDO (saisie des comptes-rendus, consultation des praticiens et médicaments).",
         "Sécurisation des accès et protection contre les injections SQL via requêtes préparées paramétrées."
       ],
-      e4Competences: "E5 : Gérer le patrimoine informatique • Mettre à disposition un service informatique • Travailler en mode projet",
+      e5Competences: "E5 : Gérer le patrimoine informatique • Mettre à disposition un service informatique • Travailler en mode projet",
       stack: ["PHP", "PDO", "MySQL", "Merise", "HTML/CSS", "Git"],
       link: "",
       repo: "https://github.com/killian-nkounkou/gsbv_2026"
@@ -215,7 +215,7 @@ const PORTFOLIO_DATA = {
         "Gestion et affichage dynamique d'une bibliothèque de contenus (chants, textes structurés, import XML/JSON) avec interface de contrôle inspirée de ProPresenter.",
         "Support de l'internationalisation (FR/EN), intégration OBS Studio et travail collaboratif versionné sur GitHub."
       ],
-      e4Competences: "E5 : Travailler en mode projet • Mettre à disposition un service informatique • Organiser son développement professionnel",
+      e5Competences: "E5 : Travailler en mode projet • Mettre à disposition un service informatique • Organiser son développement professionnel",
       stack: ["Vibe-coding (IA)", "HTML5 / CSS3", "JavaScript (ES6+)", "JSON / XML (LocalStorage)", "OBS Studio", "Git"],
       link: "",
       repo: "https://github.com/killian-nkounkou/Mode-projection"
@@ -230,7 +230,7 @@ const PORTFOLIO_DATA = {
         "Implémentation de l'inscription, de la connexion sécurisée (hachage des mots de passe, gestion des sessions PHP) et des droits d'accès.",
         "Structuration claire du code et documentation technique en vue de la revue de code de 1ʳᵉ année BTS SIO."
       ],
-      e4Competences: "E5 : Gérer le patrimoine informatique • Développer la présence en ligne • Mettre à disposition un service informatique",
+      e5Competences: "E5 : Gérer le patrimoine informatique • Développer la présence en ligne • Mettre à disposition un service informatique",
       stack: ["PHP", "PDO", "MySQL", "HTML5", "CSS3", "Git"],
       link: "",
       repo: "https://github.com/killian-nkounkou/Passion-hub"
@@ -239,13 +239,13 @@ const PORTFOLIO_DATA = {
       title: "Portfolio & Dossier de Veille Technologique",
       period: "2026",
       context: "Projet personnel • Dépôt GitHub",
-      description: "Vitrine professionnelle développée sans framework lourd pour présenter mon parcours, mes réalisations BTS SIO SLAM, ma matrice E4 et ma veille cybersécurité.",
+      description: "Vitrine professionnelle développée sans framework lourd pour présenter mon parcours, mes réalisations BTS SIO SLAM, ma matrice E5 et ma veille cybersécurité.",
       highlights: [
         "Architecture modulaire pilotée par un fichier de configuration centralisé (data.js) permettant une mise à jour rapide.",
-        "Intégration d'un tableau de correspondance avec le référentiel E4 et d'un support de veille téléchargeable (.pptx).",
+        "Intégration d'un tableau de correspondance avec le référentiel E5 et d'un support de veille téléchargeable (.pptx).",
         "Déploiement continu via GitHub et GitHub Pages."
       ],
-      e4Competences: "E5 : Développer la présence en ligne • Organiser son développement professionnel",
+      e5Competences: "E5 : Développer la présence en ligne • Organiser son développement professionnel",
       stack: ["HTML5", "CSS3", "JavaScript Vanilla", "GitHub Pages"],
       link: "https://killian-nkounkou.github.io/portfolio/",
       repo: "https://github.com/killian-nkounkou/portfolio"
@@ -255,7 +255,7 @@ const PORTFOLIO_DATA = {
   // ---------------------------------------------------------------
   // ÉPREUVE E4 — CORRESPONDANCE COMPÉTENCES & RÉALISATIONS
   // ---------------------------------------------------------------
-  e4: {
+  e5: {
     title: "Lien avec l'épreuve E5 (Support et mise à disposition de services informatiques)",
     subtitle: "Tableau de correspondance entre les 6 blocs de compétences du référentiel BTS SIO et les preuves concrètes issues de mon stage et de mes dépôts GitHub.",
     rows: [
