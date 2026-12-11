@@ -20,7 +20,6 @@ const PORTFOLIO_DATA = {
     github: "https://github.com/killian-nkounkou",
     linkedin: "https://www.linkedin.com/in/killian-nkounkou",
     cvFile: "CV_Killian-Nkounkou.pdf",
-    e5File: "Tableau_Synthese_E5_Killian_Nkounkou.pdf",
     availability: "2ᵉ année BTS SIO SLAM (2025 — 2027) • Candidat L3 Pro Administration & Sécurité des Systèmes et Réseaux",
     summary: "Étudiant en 2ᵉ année de BTS SIO option SLAM (Solutions Logicielles et Applications Métiers) au Lycée Benjamin Franklin d'Orléans, je présente ici mes réalisations en stage et mes dépôts GitHub en lien direct avec les compétences évaluées lors de l'épreuve E5.",
     softSkills: ["Autonome", "Esprit analytique", "Créatif", "Curieux", "Travail en équipe (SCRUM)"]
@@ -32,7 +31,7 @@ const PORTFOLIO_DATA = {
   skillGroups: [
     {
       category: "Développement Web",
-      e5Bloc: "E5 • Présence en ligne & Mise à disposition",
+      e5Bloc: "E5 • Développer la présence en ligne • Mettre à disposition un service",
       skills: [
         { name: "PHP (PDO / MVC)", proof: "gsbv_2026" },
         { name: "JavaScript (ES6+)", proof: "Mode-projection" },
@@ -43,7 +42,7 @@ const PORTFOLIO_DATA = {
     },
     {
       category: "POO & Développement Mobile",
-      e5Bloc: "E5 • Mise à disposition d'un service",
+      e5Bloc: "E5 • Mettre à disposition des utilisateurs un service informatique",
       skills: [
         { name: "Java & JUnit (tests)", proof: "Formation SLAM" },
         { name: "Python", proof: "Scripts & CTF" },
@@ -73,7 +72,7 @@ const PORTFOLIO_DATA = {
     },
     {
       category: "Cybersécurité & Droit IT",
-      e5Bloc: "E5 • Patrimoine IT & Présence en ligne",
+      e5Bloc: "E5 • Gérer le patrimoine informatique • Présence en ligne",
       skills: [
         { name: "Requêtes préparées (anti-SQLi)", proof: "gsbv_2026" },
         { name: "Hachage & sessions sécurisées", proof: "PassionHub" },
@@ -83,7 +82,7 @@ const PORTFOLIO_DATA = {
     },
     {
       category: "CMS & Outils Métier",
-      e5Bloc: "E5 • Support, incidents & patrimoine IT",
+      e5Bloc: "E5 • Répondre aux incidents et demandes d'assistance et d'évolution",
       skills: [
         { name: "GLPI (Gestion de parc / tickets)", proof: "Incidents" },
         { name: "WordPress & WooCommerce", proof: "Présence en ligne" },
@@ -93,7 +92,7 @@ const PORTFOLIO_DATA = {
     },
     {
       category: "Environnement & Versioning",
-      e5Bloc: "E5 • Patrimoine IT & Déploiement",
+      e5Bloc: "E5 • Gérer le patrimoine informatique • Mettre à disposition un service",
       skills: [
         { name: "Git / GitHub (Sublime Merge)", proof: "4 dépôts actifs" },
         { name: "VS Code & Eclipse IDE", proof: "Développement" },
@@ -104,7 +103,7 @@ const PORTFOLIO_DATA = {
     },
     {
       category: "Veille, IA & Communication",
-      e5Bloc: "E5 • Développement professionnel",
+      e5Bloc: "E5 • Organiser son développement professionnel",
       skills: [
         { name: "Vibe-coding & IA générative (audit/itérations)", proof: "Mode-projection" },
         { name: "Veille cybersécurité (FIDO2 / ANSSI)", proof: "Support .pptx" },
@@ -261,32 +260,32 @@ const PORTFOLIO_DATA = {
     rows: [
       {
         bloc: "Gérer le patrimoine informatique",
-        attendus: "Recenser et identifier les ressources, exploiter des référentiels, normes et standards, vérifier les conditions de continuité et de sécurité.",
+        attendus: "Recenser et identifier les ressources numériques, exploiter des référentiels, normes et standards, vérifier les niveaux d'habilitation, la continuité, les sauvegardes et les règles d'utilisation.",
         preuves: "Modélisation Merise (MCD/MLD) & bases MySQL sur gsbv_2026 et PassionHub ; gestion de version sur GitHub (Passion-hub, gsbv_2026, Mode-projection, portfolio) ; requêtes préparées PDO, hachage et conformité RGPD."
       },
       {
-        bloc: "Répondre aux incidents et demandes d'assistance",
-        attendus: "Collecter, suivre et orienter les demandes, analyser les incidents et résoudre les dysfonctionnements.",
+        bloc: "Répondre aux incidents et aux demandes d'assistance et d'évolution",
+        attendus: "Collecter, suivre et orienter des demandes ; traiter des demandes concernant les services réseau et système, applicatifs et les applications.",
         preuves: "Analyse et correction de bugs PHP/SQL et d'affichage sur gsbv_2026 et Mode-projection ; tests de formulaires et suivi des tickets sur Trello / GLPI."
       },
       {
         bloc: "Développer la présence en ligne de l'organisation",
-        attendus: "Valoriser l'image de l'organisation, référencer et assurer la sécurité/évolutivité du service web.",
+        attendus: "Participer à la valorisation de l'image de l'organisation sur les médias numériques (cadre juridique et enjeux économiques), référencer les services en ligne et participer à l'évolution d'un site Web.",
         preuves: "Stage Signal Net 41 (conception, sécurisation HTTPS et mise en ligne de www.signal-net.fr, flyers, réseaux sociaux) et publication de ce portfolio sur GitHub Pages."
       },
       {
         bloc: "Travailler en mode projet",
-        attendus: "Analyser les objectifs et modalités d'organisation, planifier les activités et évaluer les indicateurs de suivi.",
+        attendus: "Analyser les objectifs et les modalités d'organisation d'un projet, planifier les activités, évaluer les indicateurs de suivi d'un projet et analyser les écarts.",
         preuves: "Développement collaboratif par vibe-coding (prototypage itératif assisté par IA, revue et intégration) sur le dépôt Mode-projection ; conduite du projet gsbv_2026 avec méthode SCRUM, Trello et GanttProject."
       },
       {
-        bloc: "Mettre à disposition un service informatique",
-        attendus: "Déployer un service, accompagner les utilisateurs et vérifier l'efficacité de la solution.",
+        bloc: "Mettre à disposition des utilisateurs un service informatique",
+        attendus: "Réaliser les tests d'intégration et d'acceptation d'un service, déployer un service et accompagner les utilisateurs dans la mise en place d'un service.",
         preuves: "Déploiement en production et configuration d'hébergement chez Signal Net 41 ; mise à disposition des interfaces métier sur gsbv_2026 et de la régie d'affichage Mode-projection."
       },
       {
         bloc: "Organiser son développement professionnel",
-        attendus: "Mettre en place une veille informationnelle, gérer son identité professionnelle et construire son projet.",
+        attendus: "Mettre en place son environnement d'apprentissage personnel, mettre en œuvre des outils et stratégies de veille informationnelle, gérer son identité professionnelle et développer son projet professionnel.",
         preuves: "Veille technologique sur l'évolution des méthodes d'authentification (Passkeys FIDO2, MFA Fatigue ANSSI, biométrie comportementale + support .pptx), profil GitHub actif et poursuite d'études en L3 Pro Métiers de l'informatique — Administration et sécurité des systèmes et réseaux."
       }
     ]
