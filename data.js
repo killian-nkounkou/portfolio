@@ -19,7 +19,7 @@ const PORTFOLIO_DATA = {
     phone: "06 21 04 64 48",
     github: "https://github.com/killian-nkounkou",
     linkedin: "https://www.linkedin.com/in/killian-nkounkou",
-    cvFile: "CV_Killian-Nkounkou.pdf",
+    cvFile: "CV — Killian Nkounkou.pdf",
     availability: "2ᵉ année BTS SIO SLAM (2025 — 2027) • Candidat L3 Pro Administration & Sécurité des Systèmes et Réseaux",
     summary: "Étudiant en 2ᵉ année de BTS SIO option SLAM (Solutions Logicielles et Applications Métiers) au Lycée Benjamin Franklin d'Orléans, je présente ici mes réalisations en stage et mes dépôts GitHub en lien direct avec les compétences évaluées lors de l'épreuve E5.",
     softSkills: ["Autonome", "Esprit analytique", "Créatif", "Curieux", "Travail en équipe (SCRUM)"]
